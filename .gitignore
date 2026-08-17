@@ -1,0 +1,18 @@
+# Môi trường ảo
+venv311/
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Dữ liệu & model nặng (tải lại bằng dowload.py / tự động khi chạy)
+vehicles.mp4
+*.pt
+
+# File output khi chạy các bài
+bai2_output.jpg
+*_output.mp4
+output*.mp4
+report.json
